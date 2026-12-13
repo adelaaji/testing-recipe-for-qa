@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "phases": [
+    {
+      "id": "plan",
+      "title": "Plan",
+      "tasks": [
+        { "id": "plan.write", "title": "Write the test plan", "status": "pending", "dependsOn": [], "agent": "orchestrator" },
+        { "id": "plan.gate", "title": "Gate: user approves the test plan", "status": "pending", "dependsOn": ["plan.write"], "agent": "orchestrator" }
+      ]
+    },
+    {
+      "id": "run",
+      "title": "Run",
+      "tasks": [
+        { "id": "run.execute", "title": "Run the approved plan and report", "status": "pending", "dependsOn": ["plan.gate"], "agent": "orchestrator" }
+      ]
+    }
+  ]
+}
