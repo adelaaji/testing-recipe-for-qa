@@ -1,0 +1,5 @@
+{
+  "name": "QA Testing Demo",
+  "description": "Demo recipe for QA testing with two steps and a user gate between them. Step 1, Plan: the orchestrator reads the ticket and writes a short test plan. Gate: the user approves, changes or drops the plan; nothing runs until the user answers. Step 2, Run: the orchestrator runs the approved plan and writes a short QA report. Step 2 depends on step 1 through the gate. Run with Default approval only.",
+  "version": "0.1.0"
+}
